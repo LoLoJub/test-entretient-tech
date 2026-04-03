@@ -3,7 +3,7 @@
 Durée : 20-30 minutes
 
 ## Objectif
-Réaliser deux exercices simples :
+Réaliser deux exercices :
 1. Angular (frontend)
 2. Symfony (backend)
 
